@@ -5,6 +5,7 @@ Hola 👋, soy Luis Carlos Pando, aka `Mijo` (/ˈmiːhoʊ/), un [web developer](
 
 - 🌐 [Sitio personal](https://luiscarlospando.com/)
 - ✍️ [Blog](https://blog.luiscarlospando.com/)
+- 🎸 [Hitz.mx](https://hitz.mx/staff/luis-carlos-pando)
 - 🔗 [Links](https://luiscarlospando.com/links)
 - 🪪 [Contacto](https://luiscarlospando.com/contact)
 - 📸 [Fotos](https://luiscarlospando.com/photos)
