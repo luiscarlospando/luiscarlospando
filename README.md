@@ -1,4 +1,4 @@
-# Hola, soy [Luis Carlos Pando](https://luiscarlospando.com) 👋 [![omg.lol](https://omg.8bitsqu.id/?user=mijo)](https://mijo.luiscarlospando.com) ![](https://dcbadge.limes.pink/api/shield/86571896581132288?style=flat&theme=discord-inverted)
+# Hola, soy [Luis Carlos Pando](https://luiscarlospando.com) 👋
 
 Hola 👋, soy Luis Carlos Pando, aka `Mijo` (/ˈmiːhoʊ/), un [web developer](https://github.com/luiscarlospando) y lo que se ofrezca de [Chihuahua, México](https://es.wikipedia.org/wiki/Chihuahua_(Chihuahua)).
 ## Links
