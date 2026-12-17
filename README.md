@@ -1,6 +1,6 @@
-# Hola, soy [Luis Carlos Pando](https://luiscarlospando.com) 👋
+# Qué onda, soy [Luis Carlos Pando](https://luiscarlospando.com) 👋
 
-Hola 👋, soy Luis Carlos Pando, aka `Mijo` (/ˈmiːhoʊ/), un [web developer](https://github.com/luiscarlospando) y lo que se ofrezca de [Chihuahua, México](https://es.wikipedia.org/wiki/Chihuahua_(Chihuahua)).
+Soy Luis Carlos Pando, aka `Mijo` (/ˈmiːhoʊ/), un [web developer](https://github.com/luiscarlospando) y lo que se ofrezca de [Chihuahua, México](https://es.wikipedia.org/wiki/Chihuahua_(Chihuahua)).
 ## Links
 
 - 🌐 [Sitio personal](https://luiscarlospando.com/)
